@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+  --Teal_500: hsl(179, 62%, 43%);
+  --Green_400: hsl(71, 73%, 54%);
+  --Teal_100: hsl(204, 43%, 93%);
+  --Gray_500: hsl(218, 22%, 67%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Karla", sans-serif;
+
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.5rem 1.5rem 0;
+  background-color: var(--Teal_100);
+  min-width: 375px;
+  min-height: 100vh;
+}
+
+.card {
+  display: grid;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card_header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: white;
+  padding: 1.5rem;
+  line-height: 1.5;
+
+}
+
+.titulo {
+  font-size: 700;
+}
+
+.green {
+  color: var(--Teal_500);
+}
+
+.card_header--subtitulo {
+  color: var(--Green_400);
+  font-weight: 800;
+}
+
+.card_header--parrafo {
+  color: var(--Gray_500);
+}
+
+.card_body {
+  background-color: var(--Teal_500);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 1.5rem;
+  line-height: 1.5;
+}
+
+.card_body--subtitulo {
+  display: block;
+  align-items: center;
+  color: var(--Teal_100);
+  opacity: 0.8;
+  font-size: 500;
+}
+
+.numero {
+  font-size: 30px;
+  font-weight: 700;
+  color: white;
+}
+
+.btn {
+  padding: 15px 10px;
+  background-color: var(--Green_400);
+  border: 0;
+  border-radius: 6px;
+  color: var(--Teal_100);
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 1px 2px 1px 2px rgba(0, 0, 0, 0.066);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: hsl(71, 73%, 45%);
+
+}
+
+.card_footer {
+  background-color: rgba(43, 173, 173, 0.8);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  gap: 15px;
+
+}
+
+.card_footer--lista {
+  list-style: none;
+  color: var(--Teal_100);
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.card_footer--lista li {
+  margin-bottom: 5px;
+}
+
+
+
+@media (min-width: 768px) {
+  .container {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card {
+    grid-template-columns: 1fr 1fr;
+    max-width: 630px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .card_header {
+    grid-column: 1 / span 2;
+    padding: 2.5rem;
+  }
+
+  .card_body,
+  .card_footer {
+    padding: 2.5rem;
+  }
+}
